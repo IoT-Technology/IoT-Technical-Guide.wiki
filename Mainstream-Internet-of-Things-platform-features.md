@@ -4,7 +4,7 @@ IoT Platform is a device management platform on Alibaba Cloud that enables devel
 
 IoT Platform has the following benefits:
 
-## Device Connection {#section_n1t_sss_b2b .section}
+## Device Connection
 
 IoT platform provides device SDKs to help you connect devices to Alibaba Cloud.
 
@@ -12,11 +12,11 @@ IoT platform provides device SDKs to help you connect devices to Alibaba Cloud.
 -   Provides device SDKs that support various protocols, such as the MQTT and CoAP protocols. This achieves not only real-time synchronization capabilities by enabling persistent connections, but also energy efficient requirements by enabling transient connections.
 -   Supports various open-source programming languages and provides guides for embedding SDKs into different chips using your preferred programming languages. This allows enterprises to connect devices with various chips to IoT Platfrom. 
 
-## Device Communication {#section_pqf_gss_b2b .section}
+## Device Communication
 
 Devices can use the IoT platform for two-way communication with the cloud through the IoT Hub. The platform enables upload and download channels between devices and the cloud to ensure that two-way communications between the devices and the cloud are smooth and reliable. 
 
-## Device Management {#section_gds_2ss_b2b .section}
+## Device Management 
 
 IoT Platform manages the entire life cycle of devices, including device registration, function definition, script parsing, online debugging, remote configuration, firmware upgrade, remote maintenance, real-time monitoring, grouping, and device removal.
 
@@ -26,7 +26,7 @@ IoT Platform manages the entire life cycle of devices, including device registra
 -   Supports the remote upgrade of devices based on Over-The-Air \(OTA\) technology.
 -   Provides a device shadow feature that decouples devices and applications to address scenarios with unstable wireless connections.
 
-## Security {#section_klq_xrs_b2b .section}
+## Security 
 
 A multi-layered security strategy is provided to ensure the security of devices connected to the cloud.
 
@@ -40,8 +40,7 @@ A multi-layered security strategy is provided to ensure the security of devices 
     -   Permission management is provided to ensure that communications between the devices and the cloud are secure.
     -   Device-level isolation of communication resources \(such as Topic\) is provided to prevent unauthorized operations on devices.
 
-## SQL parsing and data forwarding using the Rule Engine {#section_mgr_5rs_b2b .section}
-
+## SQL parsing and data forwarding using the Rule Engine 
 IoT Platform can integrate with other Alibaba Cloud services by using the Rule Engine. You can set simple rules to transfer device data to Alibaba Cloud services for data storage and computing.  The Rule Engine has the following features:
 
 -   Establishes M2M communications between devices using rules.
