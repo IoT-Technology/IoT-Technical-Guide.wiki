@@ -1,6 +1,6 @@
 # What is IoT Platform?
 
-IoT Platform is a device management platform on Alibaba Cloud that enables developers of IoT applications to implement two-way communications between end devices \(such as sensors, final control elements, embedded devices, and smart household electrical appliances\) and the cloud by creating data channels.
+IoT Platform is a device management platform that enables developers of IoT applications to implement two-way communications between end devices \(such as sensors, final control elements, embedded devices, and smart household electrical appliances\) and the cloud by creating data channels.
 
 IoT Platform has the following benefits:
 
