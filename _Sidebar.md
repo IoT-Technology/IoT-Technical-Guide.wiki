@@ -24,7 +24,7 @@
 
 ### 设备接入和管理
 
-#### [2.1 物模型](https://github.com/sanshengshui/IOT-Technical-Guide/wiki/TSL)
+#### [2.1 物模型](https://github.com/sanshengshui/IOT-Technical-Guide/wiki/%E7%89%A9%E6%A8%A1%E5%9E%8B)
 
 #### [2.2 HTTP协议](https://github.com/sanshengshui/IOT-Technical-Guide/wiki/HTTP)
 
