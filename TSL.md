@@ -82,9 +82,9 @@ TelemetryUploadRequest includes a long Unix timestamp
 
 
 
+
+
 # Json recognition parsing
-
-
 
 ## Attribute identification analysis
 
